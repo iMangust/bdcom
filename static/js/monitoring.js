@@ -148,6 +148,10 @@ const monitoring = {
         // Единый стандарт: договоры бэджами столбиком со спойлером.
         // По умолчанию показываем не более COLLAPSE_LIMIT, остальные — по клику на «+N».
         // Логины/IP в списках ONU НЕ показываются.
+        // Структура (контейнер .d-flex flex-column, кнопка contract-toggle,
+        // скрытый блок contract-more) идентична серверному рендерингу строки
+        // ONU в device_detail.html, поэтому делегат-обработчик спойлера из
+        // common.js и CSS работают одинаково во всех списках.
         const COLLAPSE_LIMIT = 3;
         const list = (item && Array.isArray(item.all_contracts) && item.all_contracts.length)
             ? item.all_contracts
