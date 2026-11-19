@@ -1,0 +1,110 @@
+{
+  "1": {
+    "name": "P3310D_26КМ_1",
+    "hostname": "172.20.2.218",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_26_1",
+    "model": "3310"
+  },
+  "2": {
+    "name": "P3310D_26КМ_2",
+    "hostname": "172.20.3.56",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_26_2",
+    "model": "3310"
+  },
+  "3": {
+    "name": "P3310C_ЭНЕРГЕТИКИ_1",
+    "hostname": "172.20.2.116",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_ENERGETIKI_1",
+    "model": "3310"
+  },
+  "4": {
+    "name": "P3310D_ЭНЕРГЕТИКИ_2",
+    "hostname": "172.20.2.227",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_ENERGETIKI_2",
+    "model": "3310"
+  },
+  "5": {
+    "name": "GP3600-08B_ЭНЕРГЕТИКИ_3",
+    "hostname": "172.20.3.62",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "GP3600_ENERGETIKI_3",
+    "model": "GP3600"
+  },
+  "7": {
+    "name": "P3310C_2_БУГОР",
+    "hostname": "172.20.3.65",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_2BUGOR",
+    "model": "3310"
+  },
+  "8": {
+    "name": "P3310D_НИКОЛАЕВКА",
+    "hostname": "172.20.3.66",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_NIKOLAEVKA",
+    "model": "3310"
+  },
+  "9": {
+    "name": "P3310D_ПАРАТУНКА",
+    "hostname": "172.20.3.21",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_PARATUNKA",
+    "model": "3310"
+  },
+  "10": {
+    "name": "GP3600-08B_20КМ",
+    "hostname": "172.20.3.37",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_20KM",
+    "model": "GP3600"
+  },
+  "11": {
+    "name": "GP3600-16B_СТАНЦИЯ",
+    "hostname": "172.20.2.196",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_SERVERNAYA",
+    "model": "GP3600"
+  },
+  "13": {
+    "name": "P3310C_РАЗДОЛЬНЫЙ",
+    "hostname": "172.20.2.120",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_POGRANICHNIY",
+    "model": "3310"
+  },
+  "14": {
+    "name": "P3600_ПОГРАНИЧНЫЙ",
+    "hostname": "172.20.3.87",
+    "username": "admin",
+    "password": "${DEVICE_PASSWORD}",
+    "enable_password": "${DEVICE_ENABLE_PASSWORD:enable}",
+    "description": "BDCOM_POGRANICHNIY",
+    "model": "3310"
+  }
+}
