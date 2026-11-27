@@ -148,10 +148,14 @@ const monitoring = {
         // Единый стандарт: договоры бэджами столбиком со спойлером.
         // По умолчанию показываем не более COLLAPSE_LIMIT, остальные — по клику на «+N».
         // Логины/IP в списках ONU НЕ показываются.
-        // Структура (контейнер .d-flex flex-column, кнопка contract-toggle,
-        // скрытый блок contract-more) идентична серверному рендерингу строки
-        // ONU в device_detail.html, поэтому делегат-обработчик спойлера из
-        // common.js и CSS работают одинаково во всех списках.
+        // Структура (контейнер .d-flex.flex-column.contract-container, кнопка
+        // contract-toggle, скрытый блок contract-more) идентична серверному
+        // рендерингу строки ONU в device_detail.html, поэтому делегат-
+        // обработчик спойлера из common.js и правила monitoring.css
+        // (.contract-container: ширина/gap, .contract-toggle/.contract-more:
+        // width:100%, бейджи display:block) применяются одинаково во всех
+        // списках — спойлер выглядит и открывается точно как на странице
+        // устройства.
         const COLLAPSE_LIMIT = 3;
         const list = (item && Array.isArray(item.all_contracts) && item.all_contracts.length)
             ? item.all_contracts
@@ -169,9 +173,13 @@ const monitoring = {
                 `<button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 contract-toggle" ` +
                 `data-shown="${COLLAPSE_LIMIT}" data-total="${list.length}" aria-expanded="false" ` +
                 `title="Показать все договоры (${list.length})">+${hiddenCount}</button>` +
-                `<div class="d-none d-flex flex-column align-items-start gap-1 contract-more">${badges.slice(COLLAPSE_LIMIT).join('')}</div>`;
+                `<div class="d-none d-flex flex-column gap-1 contract-more">${badges.slice(COLLAPSE_LIMIT).join('')}</div>`;
         }
-        return `<div class="d-flex flex-column align-items-start gap-1">${body}</div>`;
+        // Контейнер с классом contract-container — как в device_detail.html:
+        // к нему привязаны правила monitoring.css (фикс. ширина, gap 2px,
+        // бейджи display:block на всю ширину), поэтому спойлер в списках
+        // выглядит идентично просмотру устройства.
+        return `<div class="d-flex flex-column gap-1 contract-container">${body}</div>`;
     },
     _deviceBadges(item) {
         let badges = '';
